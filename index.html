@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Shopping Site</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background: #f5f5f5;
+    }
+
+    header, footer {
+        background: #333;
+        color: #fff;
+        text-align: center;
+        padding: 15px;
+    }
+
+    nav {
+        background: #444;
+        text-align: center;
+        padding: 10px;
+    }
+
+    nav a {
+        color: white;
+        margin: 0 10px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    nav a:hover {
+        text-decoration: underline;
+    }
+
+    .products {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 20px;
+    }
+
+    .product {
+        background: #fff;
+        margin: 10px;
+        padding: 15px;
+        width: 180px;
+        text-align: center;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        transition: 0.3s ease;
+    }
+
+    .product:hover {
+        transform: scale(1.05);
+        box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+    }
+
+    .btn {
+        background: green;
+        color: white;
+        border: none;
+        padding: 8px 12px;
+        cursor: pointer;
+        margin-top: 10px;
+        border-radius: 4px;
+    }
+
+    .btn:hover {
+        background: darkgreen;
+    }
+
+</style>
+</head>
+<body>
+
+<header>
+    <h1>My Shopping Site</h1>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Products</a>
+    <a href="#">Cart</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section class="products">
+    <div class="product">
+        <h3>Smartphone</h3>
+        <p>₹12,999</p>
+        <button class="btn">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <h3>Headphones</h3>
+        <p>₹1,999</p>
+        <button class="btn">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <h3>Laptop</h3>
+        <p>₹45,000</p>
+        <button class="btn">Add to Cart</button>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2025 My Shopping Site</p>
+</footer>
+
+</body>
+</html>
